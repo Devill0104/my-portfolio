@@ -120,10 +120,9 @@ const About = () => {
           <div className="z-10 w-[50%]">
             <p className="headText">Tech Stack</p>
             <p className="subtext">
-              I specialize in a variety of languages, frameworks, and tools that
-              allow me to build robust and scalable applications. I also have knowledge of 
-              C++ programming language and can implement GSAP and framer motion to 
-              create beautiful animations and transitions in web applications.
+              I specialize in building robust and scalable applications. I also have knowledge of 
+              C++ & can implement GSAP and framer motion to 
+              create beautiful animated web applications.
             </p>
           </div>
 
